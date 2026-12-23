@@ -1,7 +1,7 @@
 services:
   app:
     build: .
-    ports: ["127.0.0.1:8000:8000"]
-    volumes: [helpdesk:/app/data]
+    ports: ["127.0.0.1:3001:3001"]
+    volumes: [app-data:/app/data]
 volumes:
-  helpdesk:
+  app-data:

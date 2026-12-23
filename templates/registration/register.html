@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block title %}Register | HelpDesk Pro{% endblock %}{% block content %}<section class="auth card"><p class="eyebrow">SUPPORT PORTAL</p><h1>Create an account</h1><p>Open your own support tickets and follow their progress.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button>Create account</button></form></section>{% endblock %}

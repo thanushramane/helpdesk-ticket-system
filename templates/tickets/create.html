@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<a href="{% url 'dashboard' %}">← Back to tickets</a><section class="card editor"><h1>New support ticket</h1><p>Describe the issue so support can understand it.</p><form method="post">{% csrf_token %}{{ form.as_p }}<button>Create ticket</button></form></section>{% endblock %}
